@@ -61,3 +61,5 @@ The clustering results indicate some overlap between customer groups. Furthermor
 **Institution:** Matsuo-Iwasawa Laboratory, The University of Tokyo  
 **Project:** Final Assignment  
 **Approach:** Unsupervised Machine Learning and Business Analytics
+
+P.S. Dataset availability: The original datasets were provided as part of the GCI World September 2026 programme. They are not included in this repository. Please refer to the programme's official materials for information about dataset access.
