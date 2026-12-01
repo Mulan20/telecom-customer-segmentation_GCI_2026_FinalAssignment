@@ -62,4 +62,46 @@ The clustering results indicate some overlap between customer groups. Furthermor
 **Project:** Final Assignment  
 **Approach:** Unsupervised Machine Learning and Business Analytics
 
-P.S. Dataset availability: The original datasets were provided as part of the GCI World September 2026 programme. They are not included in this repository. Please refer to the programme's official materials for information about dataset access.
+## Dataset and Reproducibility
+
+### Dataset Availability
+
+The datasets used in this project, `Client.csv` and `Record.csv`, were provided as part of the **GCI World September 2026 programme** for the final assignment.
+
+The original datasets are not included in this repository because they were provided through the programme, and permission for public redistribution has not been established. Therefore, users who wish to reproduce the analysis will need to obtain the datasets through the appropriate GCI World programme materials or access channels.
+
+The expected directory structure for the datasets is:
+
+```text
+telecom-customer-segmentation/
+├── telecom/
+│   ├── Client.csv
+│   └── Record.csv
+├── notebooks/
+│   └── customer_segmentation_analysis.ipynb
+├── README.md
+└── requirements.txt
+```
+
+### Running the Notebook
+
+The notebook was originally developed using **Google Colab** and includes Google Drive mounting code:
+
+```python
+from google.colab import drive
+drive.mount('/content/drive')
+```
+
+This code is specific to Google Colab and is not required when running the notebook in a local Python environment.
+
+To run the notebook locally, users will need to:
+1. Obtain the original datasets through the appropriate programme access channels.
+2. Place `Client.csv` and `Record.csv` inside the `telecom/` directory.
+3. Update the data-loading paths in the notebook to match their local environment.
+4. Install the required Python dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+**Note:** The notebook may require minor adjustments to its file paths and Google Colab-specific cells before it can run in a local environment.
